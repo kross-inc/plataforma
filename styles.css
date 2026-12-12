@@ -221,12 +221,13 @@ table.students-compact{min-width:0}
    con bordes compartidos y esquinas cuadradas, renglones compactos para que
    quepan más alumnos por pantalla). */
 .paste-hint{margin:0 0 12px;padding:9px 12px;background:#10331f;border:1px solid #1d5c3a;border-radius:8px;color:#cfe8d8}
-.capture th{padding:5px 4px;font-size:11.5px;line-height:1.15;overflow-wrap:anywhere}
+.capture th{padding:5px 4px;font-size:11.5px;line-height:1.15}
+.capture th.score-h.exam{font-size:10.5px}
 .capture th.score-h{width:28px;min-width:28px;padding:5px 1px}
 .capture td{padding:2px 6px;border:1px solid #29484c}
 .capture td:not(.scores):not(:nth-child(2)){text-align:center}
-.capture td.scores{padding:0;width:28px}
-.capture .grade{display:block;width:100%;height:27px;margin:0;padding:0;border:0;border-radius:0}
+.capture td.scores{padding:0;width:28px;height:1px}
+.capture .grade{display:block;width:100%;height:100%;min-height:27px;margin:0;padding:0;border:0;border-radius:0;background:transparent}
 .capture .grade:focus{outline:2px solid var(--cyan);outline-offset:-2px}
 .capture .grade.invalid{box-shadow:inset 0 0 0 2px var(--red)}
 .capture .grade:disabled{color:var(--muted)}
@@ -238,15 +239,15 @@ table.students-compact{min-width:0}
    empezadas (al menos un alumno con valor) y solo con captura editable;
    el amarillo siempre significa "se te pasó este alumno". El rojo de
    inválido gana sobre el amarillo; el foco cian se sigue distinguiendo. */
-.capture .grade.hole{background:#6f5c16}
-.capture .grade.invalid{background:#5a282b}
+.capture td.scores:has(>.grade.hole){background:#6f5c16}
+.capture td.scores:has(>.grade.invalid){background:#5a282b}
 
 /* T109: celdas de captura justo para el 5-10 (y decimales tipo 8.5), sin
    espacio sobrante: 34px de ancho y renglón de 27px. La tabla ya no tiene
    el piso de 760px de las demás tablas: mide lo que mide su contenido, para
    que el desplazamiento lateral en celular sea el mínimo posible. Los
-   encabezados largos de Promedio envuelven (overflow-wrap:anywhere arriba)
-   en vez de ensanchar su columna. */
+   encabezados largos de Promedio envolvían en vez de ensanchar su
+   columna (T115: encabezados cortos, sin partir palabras). */
 .capture table{min-width:0}
 .capture td:first-child{padding:2px 4px}
 
