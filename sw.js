@@ -7,7 +7,7 @@
    vieja. Al publicar una versión nueva se cambia el nombre del caché y
    el worker nuevo toma el control. */
 const CACHE = 'evalua-v10aj';
-const SHELL = ['./', 'index.html', 'app.js', 'styles.css', 'logo.png', 'supabase-config.js', 'manifest.json', 'apple-touch-icon.png', 'icon-192.png', 'icon-512.png'];
+const SHELL = ['./', 'index.html', 'app.js', 'styles.css', 'IMG_9123.png', 'supabase-config.js', 'manifest.json', 'IMG_9126.png', 'IMG_9125.png', 'IMG_9124.png'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()));
