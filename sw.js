@@ -6,7 +6,7 @@
    se actualiza al abrirla con señal, en vez de quedarse con la versión
    vieja. Al publicar una versión nueva se cambia el nombre del caché y
    el worker nuevo toma el control. */
-const CACHE = 'evalua-v10ar';
+const CACHE = 'evalua-v10as';
 const SHELL = ['./', 'index.html', 'app.js', 'styles.css', 'IMG_9123.png', 'supabase-config.js', 'manifest.json', 'IMG_9126.png', 'IMG_9125.png', 'IMG_9124.png'];
 
 self.addEventListener('install', e => {
