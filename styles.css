@@ -283,3 +283,6 @@ table.students-compact{min-width:0}
 .capture td:nth-child(2){min-width:0;white-space:nowrap}
 .capture th:nth-child(2){white-space:nowrap}
 .capture td:nth-child(2) .link{white-space:nowrap;text-align:left}
+
+/* T120: botón Cerrar sesión arriba a la derecha en computadora (el header no se ve en celular) */
+#logout-top{background:var(--ink);color:var(--white);white-space:nowrap}
